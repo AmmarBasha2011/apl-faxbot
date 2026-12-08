@@ -1,0 +1,20 @@
+{
+  "name": "faxbot",
+  "package": "faxbot",
+  "version": "1.0.0",
+  "title": "مكتبة faxbot للغة APL",
+  "description": "مكتبة faxbot للغة APL. كلمات عربية للغة APL تلف حزمة faxbot.",
+  "entry": "faxbot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "faxbot"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "faxbot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-faxbot"
+}
